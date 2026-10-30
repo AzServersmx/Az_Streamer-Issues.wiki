@@ -8,10 +8,10 @@
 
 ## 📚 Documentación
 
-- [Instalación](https://github.com/AzServersmx/Az_Streamer-Issues/wiki/Instalacion)
-- [Comandos](https://github.com/AzServersmx/Az_Streamer-Issues/wiki/Comandos)
-- [Permisos](https://github.com/AzServersmx/Az_Streamer-Issues/wiki/Permisos)
-- [Solución de problemas](https://github.com/AzServersmx/Az_Streamer-Issues/wiki/Solucion-de-problemas)
+- [Instalación](https://github.com/AzServersmx/Az_Streamer-Issues/wiki/Instalación)
+- [Comandos](https://github.com/AzServersmx/Az_Streamer-Issues/wiki/Comandos-de-Az_Streamer)
+- [[guía de permisos](https://github.com/AzServersmx/Az_Streamer-Issues/wiki/guía-de-permisos)]
+- [Solución de problemas](https://github.com/AzServersmx/Az_Streamer-Issues/wiki/Solucion‐de‐problemas)
 
 
 ## ⚙️ Compatibilidad de la versión 1.0.0
