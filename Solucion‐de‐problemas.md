@@ -48,7 +48,7 @@ Si no aparece, consulta la consola para identificar posibles errores de iniciali
 
 Si no logras resolver el problema, puedes abrir un reporte en nuestro repositorio oficial.
 
-[[Crear un reporte en GitHub](https://github.com/AzServersmx/Az_Streamer-Issues/issues)](https://github.com/AzServersmx/Az_Streamer-Issues/issues)
+[[Crear un reporte en GitHub](https://github.com/AzServersmx/Az_Streamer-Issues/issues)]
 
 Incluye la siguiente información:
 
