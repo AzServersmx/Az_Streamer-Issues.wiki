@@ -8,10 +8,11 @@
 
 ## 📚 Documentación
 
-- **Instalación:** Aprende a instalar Az_Streamer en tu servidor.
-- **Comandos:** Descubre los 11 comandos disponibles.
-- **Permisos:** Configura quién puede utilizar cada herramienta.
-- **Solución de problemas:** Encuentra respuestas a errores frecuentes.
+- [Instalación](https://github.com/AzServersmx/Az_Streamer-Issues/wiki/Instalacion)
+- [Comandos](https://github.com/AzServersmx/Az_Streamer-Issues/wiki/Comandos)
+- [Permisos](https://github.com/AzServersmx/Az_Streamer-Issues/wiki/Permisos)
+- [Solución de problemas](https://github.com/AzServersmx/Az_Streamer-Issues/wiki/Solucion-de-problemas)
+
 
 ## ⚙️ Compatibilidad de la versión 1.0.0
 
