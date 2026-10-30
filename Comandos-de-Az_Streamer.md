@@ -10,7 +10,7 @@ Comando | Descripción
 <p><strong><span>Ejemplos:</span></strong></p><pre><code><span>/coords
 /anuncio ¡El evento comienza en 5 minutos!</span></code></pre><h2><span>Información importante</span></h2><p><span>Todos los comandos requieren permisos específicos.</span></p><p><span>En los ejemplos:</span></p><ul><li><p><code><span>[valor]</span></code><span> indica un parámetro opcional.</span></p></li><li><p><code><span>&lt;valor&gt;</span></code><span> indica un parámetro obligatorio.</span></p></li></ul><p><span>Consulta la </span><a href="app://-/Permisos"><span>lista completa de permisos</span></a><span>.</span></p><h2><span>Soporte</span></h2><p><span>¿Un comando no funciona como esperabas?</span></p><p><a href="https://github.com/AzServersmx/Az_Streamer-Issues/issues"><span>Reportar un problema</span></a></p><p><strong><span>Desarrollado por AZ Servers.</span></strong></p></body></html><!--EndFragment-->
 </body>
-</html># Comandos de Az_Streamer
+</html>
 
 Az_Streamer 1.0.0 incluye **11 comandos** diseñados para facilitar la administración del servidor, la organización de eventos y la comunicación con los jugadores.
 
