@@ -1,4 +1,4 @@
-#Az_Streamer — Wiki Oficial
+### Az_Streamer — Wiki Oficial
 
 ¡Hey! Bienvenido a la wiki oficial de **Az_Streamer**, un plugin creado para hacer más fácil y divertida la administración de tu servidor de streams.
 
