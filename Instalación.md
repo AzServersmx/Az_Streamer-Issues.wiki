@@ -40,7 +40,7 @@ Por defecto, los jugadores normales no tienen acceso a ellos.
 
 Puedes administrar estos permisos mediante un plugin como LuckPerms.
 
-Consulta nuestra [[guía de permisos](app://-/Permisos)](Permisos) para conocerlos.
+Consulta nuestra [[guía de permisos](https://github.com/AzServersmx/Az_Streamer-Issues/wiki/guía-de-permisos)] para conocerlos.
 
 
 **AZ Servers**
