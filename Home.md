@@ -1,5 +1,7 @@
 ### Az_Streamer — Wiki Oficial
 
+![Az_Streamer Presentation](https://cdn.modrinth.com/data/cached_images/279e09eb01908584eb0af8ae298950cd30e43cdf_0.webp)
+
 ¡Hey! Bienvenido a la wiki oficial de **Az_Streamer**, un plugin creado para hacer más fácil y divertida la administración de tu servidor de streams.
 
 ¿Quieres cambiar el clima durante tu stream? ¿Organizar un sorteo entre tus jugadores? ¿Iniciar una cuenta regresiva para un evento?
