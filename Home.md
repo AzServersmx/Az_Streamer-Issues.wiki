@@ -24,9 +24,9 @@
 
 ¿Encontraste un error o tienes una sugerencia?
 
-🐛 [[Reportar un problema](https://github.com/AzServersmx/Az_Streamer-Issues/issues)](https://github.com/AzServersmx/Az_Streamer-Issues/issues)
+🐛 [Reportar un problema](https://github.com/AzServersmx/Az_Streamer-Issues/issues)
 
-💬 [[Únete a nuestro Discord](https://discord.gg/zKE9MQwK6)](https://discord.gg/zKE9MQwK6)
+💬 [Únete a nuestro Discord](https://discord.gg/zKE9MQwK6)
 
 ## 💙 AZ Servers
 
