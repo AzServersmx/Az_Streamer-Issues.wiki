@@ -86,6 +86,6 @@ Recomendamos otorgar únicamente los permisos necesarios a cada grupo o jugador.
 
 ## Soporte
 
-Si tienes problemas con los permisos, puedes [[reportarlo en GitHub](https://github.com/AzServersmx/Az_Streamer-Issues/issues)](https://github.com/AzServersmx/Az_Streamer-Issues/issues).
+Si tienes problemas con los permisos, puedes [[reportarlo en GitHub](https://github.com/AzServersmx/Az_Streamer-Issues/issues)]
 
 **AZ Servers — Documentación oficial.**
